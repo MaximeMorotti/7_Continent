@@ -36,10 +36,14 @@ _Avoid_: Plume (as the place where debris is searched)
 
 ### Time
 
+**Usable date**:
+A rainy-season image on which SCL clouds cover less than a set fraction of the sea of the study area; only usable dates enter the first detection date and the drift.
+_Avoid_: Cloud-free date (land and the rest of the tile may still be cloudy)
+
 **First detection date**:
-The earliest image of a rainy season on which floating debris is detected in the study area.
+The earliest usable date of a rainy season on which floating debris (above a minimum area) is detected in the study area.
 _Avoid_: First appearance after a rain event (no rainfall data is used)
 
 **Drift**:
-The displacement of the floating-debris centroid in the search zone between two close cloud-free dates, expressed as a direction and a speed.
+The displacement of the floating-debris centroid between two close usable dates, measured in the search zone common to both, expressed as a direction and a speed.
 _Avoid_: Trajectory, windrow tracking (individual windrows are not matched)

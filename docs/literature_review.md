@@ -120,7 +120,7 @@ The three articles complement each other:
    - **NDVI** to separate debris from Sargassum;
    - **MNDWI** (B3/B11, Xu 2006) to mask land. We first used the NDWI (B3/B8), but it classifies the turbid core of the Motagua plume as land (sediments reflect in the NIR); in the SWIR even turbid water stays dark;
    - **NDTI** for the plume.
-3. **Period:** September to November, after heavy rains, on images with few clouds (the authors rejected images above 25 %; we keep images below 20 %).
+3. **Period:** September to November, after heavy rains, on images with few clouds (the authors rejected images above 25 %; we keep a demo image below 20 % tile cloud cover, and for the season, tiles below 50 % whose sea, inside our AOI, is less than 10 % cloudy).
 4. **What we really detect:** "floating debris" (plastic mixed with wood and vegetation), not pure plastic.
 5. **Atmospheric correction:** the three articles use ACOLITE on L1C images. We use **L2A (Sen2Cor)** images through sentinelhub. Biermann cites studies showing that Sen2Cor is also suitable, but our thresholds must be **recalibrated**. A point to mention in the oral defense.
 
