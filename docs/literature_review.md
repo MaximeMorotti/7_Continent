@@ -118,7 +118,7 @@ The three articles complement each other:
 2. **Indices:**
    - **FDI** to detect;
    - **NDVI** to separate debris from Sargassum;
-   - **NDWI** to mask land;
+   - **MNDWI** (B3/B11, Xu 2006) to mask land. We first used the NDWI (B3/B8), but it classifies the turbid core of the Motagua plume as land (sediments reflect in the NIR); in the SWIR even turbid water stays dark;
    - **NDTI** for the plume.
 3. **Period:** September to November, after heavy rains, on images with few clouds (the authors rejected images above 25 %; we keep images below 20 %).
 4. **What we really detect:** "floating debris" (plastic mixed with wood and vegetation), not pure plastic.

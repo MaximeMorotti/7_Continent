@@ -24,7 +24,7 @@ Student project (EPF, CVwML Lab 2): a Sentinel-2 pipeline detecting floating deb
 - B6 and B11 are native 20 m: the default resolution is 20 m.
 - Sentinel Hub refuses outputs larger than 2500 × 2500 px (`image_size` handles it).
 - Keep time windows narrow: debris drifts ~6 km/day, so a multi-date mosaic mixes windrows.
-- Floating debris has a high NIR, like land: the NDWI land mask puts small "land" patches back into water.
+- The land mask uses the MNDWI (B3/B11), not the NDWI (B3/B8): the turbid plume core has NDWI < 0 and would be masked as land. Floating debris can also look like land, so small "land" patches are put back into water.
 
 ## Secrets
 

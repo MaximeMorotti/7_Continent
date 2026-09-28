@@ -116,7 +116,7 @@ Les trois articles se complètent :
 2. **Indices :**
    - **FDI** pour détecter ;
    - **NDVI** pour séparer déchets et sargasses ;
-   - **NDWI** pour masquer la terre ;
+   - **MNDWI** (B3/B11, Xu 2006) pour masquer la terre. Le NDWI (B3/B8) classait le cœur turbide du panache en terre (les sédiments réfléchissent dans le NIR) ; dans le SWIR, même l'eau turbide reste sombre ;
    - **NDTI** pour le panache.
 3. **Période :** septembre à novembre, après de fortes pluies, sur des images avec peu de nuages (les auteurs rejetaient au-delà de 25 %).
 4. **Ce qu'on détecte vraiment :** des « débris flottants » (plastique mélangé à du bois et à des végétaux), pas du plastique pur.
