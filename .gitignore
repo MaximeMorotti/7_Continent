@@ -1,0 +1,21 @@
+# Personal Copernicus credentials: never commit (use myCopernicusCredentials.example.py)
+myCopernicusCredentials.py
+
+# Scientific articles (copyrighted PDFs, kept locally)
+article/
+
+# Generated files and downloaded data
+outputs/
+data/
+*.tif
+*.tiff
+*.jp2
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Office lock files
+~$*
