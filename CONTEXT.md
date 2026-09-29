@@ -22,6 +22,10 @@ _Avoid_: Trail, streak, filament
 Floating brown seaweed; the main natural look-alike of floating debris, separated from it in the FDI × NDVI feature space.
 _Avoid_: Algae, seaweed (generic)
 
+**Look-alike**:
+A feature that passes the FDI anomaly threshold without being floating debris: the front of the plume core, clouds missed by the SCL, foam, sun glint, boats and their wakes. Flagged in step 7, not removed from the floating debris. Sargassum, the main natural look-alike, is separated earlier, in step 5.
+_Avoid_: Noise, artefact (when the cause is known)
+
 **Plume**:
 The turbid, sediment-loaded water discharged by the Motagua. Only its **core** (NDTI > threshold, connected to the mouth) is mapped; the diluted plume beyond it cannot be separated from clear water by the NDTI.
 _Avoid_: Turbid zone, river outflow, panache
